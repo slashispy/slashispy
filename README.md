@@ -122,12 +122,12 @@ Conozco la metodología de **desarrollo guiado por especificaciones con IA**: pr
 
 | Repo | Role / Rol |
 |---|---|
-| [quicktask](https://github.com/slashispy/quicktask) | Go API with MongoDB, validates JWT / API en Go con MongoDB, valida JWT |
-| [quicktask-auth](https://github.com/slashispy/quicktask-auth) | Quarkus JWT issuer (RS256, client credentials) / Emisor de JWT en Quarkus (RS256, client credentials) |
-| [helm-chart-generic-app](https://github.com/slashispy/helm-chart-generic-app) | Generic, reusable Helm chart / Helm chart genérico y reutilizable |
-| [gitops-app-values](https://github.com/slashispy/gitops-app-values) | Per-app values for the chart / Values por aplicación para el chart |
-| [gitops-argocd-apps](https://github.com/slashispy/gitops-argocd-apps) | App of Apps + ApplicationSet |
-| [kind-gitops-utility-belt](https://github.com/slashispy/kind-gitops-utility-belt) | Bootstrap scripts, KIND config and [tutorial](https://slashispy.github.io/kind-gitops-utility-belt/) / Scripts de bootstrap, KIND y [tutorial](https://slashispy.github.io/kind-gitops-utility-belt/) |
+| [quicktask](https://github.com/x-factor-machine/quicktask) | Go API with MongoDB, validates JWT / API en Go con MongoDB, valida JWT |
+| [quicktask-auth](https://github.com/x-factor-machine/quicktask-auth) | Quarkus JWT issuer (RS256, client credentials) / Emisor de JWT en Quarkus (RS256, client credentials) |
+| [helm-chart-generic-app](https://github.com/x-factor-machine/helm-chart-generic-app) | Generic, reusable Helm chart / Helm chart genérico y reutilizable |
+| [gitops-app-values](https://github.com/x-factor-machine/gitops-app-values) | Per-app values for the chart / Values por aplicación para el chart |
+| [gitops-argocd-apps](https://github.com/x-factor-machine/gitops-argocd-apps) | App of Apps + ApplicationSet |
+| [kind-gitops-utility-belt](https://github.com/x-factor-machine/kind-gitops-utility-belt) | Bootstrap scripts, KIND config and [tutorial](https://x-factor-machine.github.io/kind-gitops-utility-belt/) / Scripts de bootstrap, KIND y [tutorial](https://x-factor-machine.github.io/kind-gitops-utility-belt/) |
 
 ---
 
